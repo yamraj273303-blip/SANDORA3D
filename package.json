@@ -1,0 +1,11 @@
+{
+  "name": "sandora3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "vendor": "node scripts/vendor-three.cjs",
+    "test": "node test/run.js"
+  },
+  "dependencies": { "three": "0.160.0" }
+}
